@@ -11,12 +11,13 @@ This project demonstrates a comprehensive data warehousing and analytics solutio
 This project involves:
 
   1. **Data Architecture**: Designing a modern data warehouse using **medallion architecture** Bronze, Silver and Gold layers.
-  <img width="1405" height="744" alt="image" src="https://github.com/user-attachments/assets/efff7410-ae4a-4a38-810d-8e343b009b5e" />
+
 ```
 ├── Bronze Layer/    [Stores raw data as-is from the source systems. Data is ingested from CSV Files into SQL Server Database]
 ├── Silver Layer/    [This layer includes data cleansing, standardization, and normalization processes to prepare data for analysis]
 ├── Gold Layer/      [Houses business-ready data modeled into a star schema required for reporting and analytics]
 ```
+  <img width="1405" height="744" alt="image" src="https://github.com/user-attachments/assets/efff7410-ae4a-4a38-810d-8e343b009b5e" />
  
   2. **ETL Pipelines**: Extracting, transforming, and loading data from source systems into the warehouse.
   3. **Data Modeling**: Developing fact and dimension tables optimized for analytical queries.
@@ -28,8 +29,8 @@ This project involves:
 
 ```
 [sql-data-warehouse-project-2]/
-├── 01_datasets/    [the source files the project loads]
-├── 02_docs/        [the requirements, the diagrams and the notes]
+├── 01_datasets/            [the source files the project loads]
+├── 02_docs/                [the requirements, the diagrams and the notes]
 ├── 03_scripts/             [the project scripts]
 │   ├── init_database.sql   [creates the database]
 │   ├── bronze/             [loads the raw files]
