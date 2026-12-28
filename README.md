@@ -1,6 +1,6 @@
-#[SQL Data Warehouse and Analytics Project #2]
+# SQL Data Warehouse and Analytics Project #2
 
-Welcome to the ** SQL Data Warehouse and Analytics repository #2**! 🚀
+Welcome to the **SQL Data Warehouse and Analytics repository #2**! 🚀
 
 This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights. Designed as a portifolio project, it highlights industry best practices in data engineering and analytics.
 
@@ -13,9 +13,9 @@ This project involves:
   1. **Data Architecture**: Designing a modern data warehouse using **medallion architecture** Bronze, Silver and Gold layers.
   <img width="1405" height="744" alt="image" src="https://github.com/user-attachments/assets/efff7410-ae4a-4a38-810d-8e343b009b5e" />
 
-        a) **Bronze Layer**: Stores raw data as-is from the source systems. Data is ingested from CSV Files into SQL Server Database.
-        b) **Silver Layer**: This layer includes data cleansing, standardization, and normalization processes to prepare data for analysis.
-        c) **Gold Layer**: Houses business-ready data modeled into a star schema required for reporting and analytics.
+        **Bronze Layer**: Stores raw data as-is from the source systems. Data is ingested from CSV Files into SQL Server Database.
+        **Silver Layer**: This layer includes data cleansing, standardization, and normalization processes to prepare data for analysis.
+        **Gold Layer**: Houses business-ready data modeled into a star schema required for reporting and analytics.
      
   2. **ETL Pipelines**: Extracting, transforming, and loading data from source systems into the warehouse.
   3. **Data Modeling**: Developing fact and dimension tables optimized for analytical queries.
@@ -78,7 +78,6 @@ These insights empower stakeholders with key business metrics, enabling strategi
 
 Based on [SQL Data Warehouse] by Baraa Khatib Salkini. 
 
-Built with Data With Baraa
 [![Built with Data With Baraa](https://img.shields.io/badge/Built_with-Data_With_Baraa-F5B301?style=for-the-badge)](https://github.com/DataWithBaraa/sql-data-warehouse-project)
 
 **What I added or changed:** I used the structure of the project, applying it to a whole new dataset. 
@@ -93,4 +92,4 @@ This project is licensed under [MIT License](LICENSE). You are free to use, modi
 
 ## 👋 About me
 
-Hi there! I'm **Marcelle Martins**. I'm a data analyst and lawyer, exploring the wonderful world of data! [LinkedIn](https://www.linkedin.com/in/marcelle-martins-lemes/)
+Hi there! I'm **Marcelle Martins**. I'm a data analyst and lawyer, exploring the wonderful world of data! [LinkedIn.](https://www.linkedin.com/in/marcelle-martins-lemes/)
